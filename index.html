@@ -363,15 +363,33 @@ h2.title em{font-family:'Playfair Display',serif;font-style:italic;font-weight:4
 
 /* TESTIMONIALES */
 .testi-section{background:#0a0a0a}
-.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#1c1c1c;margin-top:56px}
-.testi-card{background:#0a0a0a;padding:36px 30px;transition:background .2s}
-.testi-card:hover{background:#0f0f0f}
-.testi-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:3rem;color:var(--red);opacity:.25;line-height:1;margin-bottom:8px}
+.testi-marquee{margin-top:56px;display:grid;gap:16px;min-width:0}
+.testi-row{height:270px;overflow-x:auto;overflow-y:hidden;mask-image:linear-gradient(to right,transparent,#000 24px,#000 calc(100% - 24px),transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.testi-track,.testi-group{display:flex;width:max-content;height:100%}
+.testi-group{gap:16px;padding-right:16px;flex-shrink:0}
+.testi-card{box-sizing:border-box;flex:0 0 560px;width:560px;height:100%;padding:28px;background:#111;border:1px solid #1c1c1c;overflow-y:auto}
+.testi-person{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.testi-avatar{display:grid;place-items:center;flex:0 0 44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-family:'Barlow Condensed','BC Fallback',sans-serif;font-size:1.5rem;font-weight:700}
 .stars{color:var(--gold);font-size:.8rem;letter-spacing:3px;margin-bottom:14px}
-.testi-text{font-size:.92rem;color:#aaa;line-height:1.8;margin-bottom:20px}
-.testi-divider{width:28px;height:1px;background:var(--red);margin-bottom:12px}
+.testi-text{font-size:.92rem;color:#aaa;line-height:1.8;margin:0}
 .testi-name{font-family:'Barlow Condensed','BC Fallback',sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff}
-.testi-car{font-size:.78rem;color:var(--muted)}
+.testi-date{font-size:.78rem;color:var(--muted);margin-top:4px}
+.testi-row.is-ready{overflow-x:hidden}
+.testi-row.is-ready .testi-track{animation:testi-scroll var(--testi-duration,40s) linear infinite}
+.testi-row:nth-child(2) .testi-track{animation-direction:reverse}
+.testi-row:hover .testi-track,.testi-row:focus-within .testi-track{animation-play-state:paused}
+.testi-row:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+@keyframes testi-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:768px){
+  .testi-marquee{margin-top:36px}
+  .testi-row{height:420px}
+  .testi-card{flex-basis:320px;width:320px;padding:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .testi-row.is-ready{overflow-x:auto}
+  .testi-row.is-ready .testi-track{animation:none;transform:none}
+  .testi-marquee [data-testi-copy]{display:none}
+}
 
 /* CONTACTO */
 .contact-section{background:#0d0d0d}
@@ -440,7 +458,6 @@ footer{background:#060606;border-top:2px solid var(--red);padding:52px 0 24px}
   .ev-split{grid-template-columns:1fr}
   .ev-img-col{min-height:320px}
   .ev-img-col::after{background:linear-gradient(to bottom,transparent 50%,#060906 100%)}
-  .testi-grid{grid-template-columns:repeat(2,1fr)}
   .contact-grid{grid-template-columns:1fr;gap:40px}
   .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
 }
@@ -498,8 +515,6 @@ footer{background:#060606;border-top:2px solid var(--red);padding:52px 0 24px}
   .ev-content-col{padding:36px 22px}
   .ev-feat{padding:14px 16px}
 
-  .testi-grid{grid-template-columns:1fr;margin-top:36px}
-  .testi-card{padding:28px 22px}
 
   .form-panel{padding:24px 20px}
   .frow{grid-template-columns:1fr}
@@ -814,54 +829,44 @@ footer{background:#060606;border-top:2px solid var(--red);padding:52px 0 24px}
     <p style="color:var(--muted);margin-top:14px;font-size:1rem">Más de 50 reseñas de 5 estrellas en los últimos 3 meses.</p>
   </div>
   <div class="wrap">
-    <div class="testi-grid reveal">
-      <div class="testi-card">
-        <div class="testi-quote">"</div>
-        <div class="stars">★★★★★</div>
-        <p class="testi-text">Una experiencia muy positiva, con la reparación del compresor del aire de mi vehículo. Técnicos profesionales y atención de primera. Desde el primer momento que llegas, es más solo demoraron 24 horas en el trabajo. El precio muy cómodo. Visítelos cuando tengan un inconveniente con su vehículo.</p>
-        <div class="testi-divider"></div>
-        <div class="testi-name">Fausto Cabrera Barrera</div>
-        <div class="testi-car">Reseña de Google</div>
+    <div class="testi-marquee">
+      <div class="testi-row" tabindex="0" role="region" aria-label="Opiniones de clientes, fila 1">
+        <div class="testi-track"><div class="testi-group">
+          <article class="testi-card">
+            <div class="testi-person"><span class="testi-avatar" aria-hidden="true">F</span><div><div class="testi-name">Fausto Cabrera Barrera</div></div></div>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testi-text">Una experiencia muy positiva, con la reparación del compresor del aire de mi vehículo. Técnicos profesionales y atención de primera. Desde el primer momento que llegas, es más solo demoraron 24 horas en el trabajo. El precio muy cómodo. Visítelos cuando tengan un inconveniente con su vehículo.</p>
+          </article>
+          <article class="testi-card">
+            <div class="testi-person"><span class="testi-avatar" aria-hidden="true">I</span><div><div class="testi-name">Ing. Giovanny Flores</div></div></div>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testi-text">Muy profesionales en su servicio, buen trato al cliente y personal muy calificado, recomendable al 100 %.</p>
+          </article>
+          <article class="testi-card">
+            <div class="testi-person"><span class="testi-avatar" aria-hidden="true">A</span><div><div class="testi-name">Abg. Roberto Zambrano</div></div></div>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testi-text">Muy profesionales las personas que me atendieron, explicándome el procedimiento y dando soluciones rápidas. ¡Mi Peugeot salió perfecto!</p>
+          </article>
+        </div></div>
       </div>
-      <div class="testi-card">
-        <div class="testi-quote">"</div>
-        <div class="stars">★★★★★</div>
-        <p class="testi-text">Muy profesionales en su servicio, buen trato al cliente y personal muy calificado, recomendable al 100 %.</p>
-        <div class="testi-divider"></div>
-        <div class="testi-name">Ing. Giovanny Flores</div>
-        <div class="testi-car">Local Guide · Reseña de Google</div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">"</div>
-        <div class="stars">★★★★★</div>
-        <p class="testi-text">Muy profesionales las personas que me atendieron, explicándome el procedimiento y dando soluciones rápidas. ¡Mi Peugeot salió perfecto!</p>
-        <div class="testi-divider"></div>
-        <div class="testi-name">Abg. Roberto Zambrano</div>
-        <div class="testi-car">Reseña de Google</div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">"</div>
-        <div class="stars">★★★★★</div>
-        <p class="testi-text">Nos recibieron muy bien. Detectaron el problema del carro enseguida. Volveré sin dudas.</p>
-        <div class="testi-divider"></div>
-        <div class="testi-name">Nicolas Thomson</div>
-        <div class="testi-car">Local Guide · Reseña de Google</div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">"</div>
-        <div class="stars">★★★★★</div>
-        <p class="testi-text">La mejor atención!!! Y los tiempos súper coordinados!!! Recomendadisimo!!!</p>
-        <div class="testi-divider"></div>
-        <div class="testi-name">Maria Izquierdo</div>
-        <div class="testi-car">Reseña de Google</div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-quote">"</div>
-        <div class="stars">★★★★★</div>
-        <p class="testi-text">Muy buen servicio. Hice limpieza de inyectores y cuerpo de aceleración. Mi carro quedó perfecto.</p>
-        <div class="testi-divider"></div>
-        <div class="testi-name">Jorge Herrera</div>
-        <div class="testi-car">Reseña de Google</div>
+      <div class="testi-row" tabindex="0" role="region" aria-label="Opiniones de clientes, fila 2">
+        <div class="testi-track"><div class="testi-group">
+          <article class="testi-card">
+            <div class="testi-person"><span class="testi-avatar" aria-hidden="true">N</span><div><div class="testi-name">Nicolas Thomson</div></div></div>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testi-text">Nos recibieron muy bien. Detectaron el problema del carro enseguida. Volveré sin dudas.</p>
+          </article>
+          <article class="testi-card">
+            <div class="testi-person"><span class="testi-avatar" aria-hidden="true">M</span><div><div class="testi-name">Maria Izquierdo</div></div></div>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testi-text">La mejor atención!!! Y los tiempos súper coordinados!!! Recomendadisimo!!!</p>
+          </article>
+          <article class="testi-card">
+            <div class="testi-person"><span class="testi-avatar" aria-hidden="true">J</span><div><div class="testi-name">Jorge Herrera</div></div></div>
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testi-text">Muy buen servicio. Hice limpieza de inyectores y cuerpo de aceleración. Mi carro quedó perfecto.</p>
+          </article>
+        </div></div>
       </div>
     </div>
     <div style="text-align:center;margin-top:40px">
@@ -1174,6 +1179,7 @@ footer{background:#060606;border-top:2px solid var(--red);padding:52px 0 24px}
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
+<script src="/testimonials.js" defer></script>
 <script src="/main.js" defer></script>
 <script src="/site.js" defer></script>
 <script src="/contact-form.js" defer></script>
