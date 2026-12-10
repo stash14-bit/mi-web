@@ -1,8 +1,8 @@
-> Reparación de cajas de cambio manuales y automáticas en Guayaquil. Diagnóstico computarizado, repuestos de calidad, garantía escrita. El equipo de Autolasa, 20 años.
+> Taller de cajas de cambio automáticas y manuales en Guayaquil. Reparación de transmisiones, diagnóstico sin costo y garantía escrita. Escríbenos.
 
 # Cajas de Cambio en Guayaquil
 
-Reparación de cajas manuales y automáticas con diagnóstico computarizado. Cuando la caja empieza a fallar, cada kilómetro que esperas multiplica el daño.
+Taller de cajas de cambio en Guayaquil: reparación de cajas automáticas y manuales con diagnóstico computarizado. Cuando la caja empieza a fallar, cada kilómetro que esperas multiplica el daño.
 
 > **Resumen:** Autonation diagnostica y repara cajas manuales, automáticas y CVT. El proceso incluye escáner de transmisión, análisis del fluido y prueba en ruta para identificar el problema. Recibes un presupuesto detallado antes de aprobar la reparación, con repuestos acordados, prueba de manejo posterior y garantía escrita.
 
@@ -14,13 +14,13 @@ Las cajas de cambio —especialmente las automáticas— rara vez avisan con cla
 
 El diagnóstico temprano transforma una reparación parcial en una reparación completa que no era necesaria.
 
-## Servicios de Transmisión
+## Reparación de cajas automáticas y transmisiones en Guayaquil
 
-### Caja Manual
+### Reparación de cajas de cambio manuales
 
-Reparación completa de cajas manuales — sincronizadores, engranajes, rodamientos y retenes.
+Arreglo completo de cajas manuales — sincronizadores, engranajes, rodamientos y retenes.
 
-### Caja Automática
+### Reparación de caja automática
 
 Reparación de cajas automáticas convencionales. Solenoides, convertidor de par y cuerpo de válvulas.
 
@@ -28,9 +28,9 @@ Reparación de cajas automáticas convencionales. Solenoides, convertidor de par
 
 Diagnóstico y reparación de transmisiones CVT — cada vez más comunes en marcas japonesas y chinas.
 
-### Cambio de Aceite ATF
+### Cambio de aceite de caja
 
-Servicio de aceite de transmisión automática con fluidos especificados por el fabricante. Incluye diagnóstico.
+Cambio de aceite de caja manual y automática (ATF) con fluidos especificados por el fabricante. Incluye diagnóstico.
 
 ### Diferencial y Cardán
 
@@ -90,9 +90,23 @@ Referencia general: caja manual cada 40.000–60.000 km; automática y CVT entre
 
 ### ¿Cuánto cuesta reparar una caja de cambios en Ecuador?
 
-Depende del tipo de falla y de transmisión. Como referencia del mercado en Guayaquil, va desde $120 (ajuste o cambio de aceite y kit) hasta $1.800 (reconstrucción completa de caja automática o CVT). El diagnóstico es gratuito y el presupuesto exacto sale de ahí, con garantía escrita.
+Como referencia en Guayaquil, reparar una caja de cambios cuesta entre $1.500 y $7.000 más IVA, según el tipo de transmisión y la falla. El diagnóstico es gratuito y el presupuesto exacto sale de ahí, con garantía escrita.
+
+### ¿Cuánto cuesta el cambio de aceite de caja en Ecuador?
+
+Está entre $60 y $320 más IVA. Depende de si la caja es automática o manual y de cuántos filtros internos tiene. El valor exacto se confirma tras revisar tu vehículo.
+
+### ¿Cuánto cuesta bajar una caja de cambios?
+
+Bajar la caja cuesta entre $150 y $250 más IVA, según el vehículo. El valor exacto se confirma tras el diagnóstico.
+
+### ¿Cuánto cuesta cambiar la caja de cambios por una nueva?
+
+Una caja nueva puede ir desde $7.000 hasta $16.000 más IVA, según la marca y el modelo. Antes de reemplazarla conviene el diagnóstico: reparar la actual suele costar entre $1.500 y $7.000 más IVA.
 
 ### Servicios relacionados
+
+También puedes ver nuestros [combos de mantenimiento](https://www.autonation.com.ec/combos) con precios.
 
 ## Cuanto antes lo atiendes, menor es el costo
 
