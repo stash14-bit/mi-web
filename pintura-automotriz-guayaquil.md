@@ -104,7 +104,7 @@ Referencia: un panel toma 1 a 2 días (preparación, aplicación, secado y pulid
 
 ### ¿El trabajo de pintura tiene garantía?
 
-Sí. Todos los trabajos de pintura se entregan con garantía por escrito contra defectos de aplicación (desprendimiento, burbujas, diferencia de color). Atendemos clientes de Guayaquil, Samborondón, La Aurora y Daule — el taller está detrás del Edificio Milenium.
+Sí. Todos los trabajos de pintura se entregan con garantía por escrito contra defectos de aplicación (desprendimiento, burbujas, diferencia de color). Atendemos clientes de Guayaquil, La Joya, Samborondón, La Aurora y Daule — el taller está detrás del Edificio Milenium.
 
 ## El presupuesto es gratuito y sin compromiso
 
@@ -112,7 +112,7 @@ Mándanos fotos por WhatsApp y te respondemos con un presupuesto en el día. Sin
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

@@ -112,7 +112,7 @@ El freno convencional sigue funcionando, así que puedes llegar al taller sin re
 
 ### ¿Hacen diagnóstico de frenos para clientes de Samborondón y Daule?
 
-Sí. El taller está en La Aurora, detrás del Edificio Milenium — a minutos de Samborondón, Daule y la vía a la costa. Atendemos el sistema de frenos completo de cualquier marca: pastillas, discos, pinzas, líquido, ABS, ESC y freno de mano, con revisión gratuita al ingreso y garantía escrita.
+Sí. El taller está en La Aurora, detrás del Edificio Milenium — a minutos de La Joya, Samborondón, Daule y la vía a la costa. Atendemos el sistema de frenos completo de cualquier marca: pastillas, discos, pinzas, líquido, ABS, ESC y freno de mano, con revisión gratuita al ingreso y garantía escrita.
 
 ### Servicios relacionados
 
@@ -122,7 +122,7 @@ No esperes a que los frenos fallen. La revisión completa del sistema de frenos 
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

@@ -1,6 +1,6 @@
-> Taller multimarca en La Aurora, cerca de Guayaquil y Samborondón. Estándares de concesionario, repuestos originales o genéricos, garantía escrita. 7 Premios Presidente Chevrolet.
+> Taller multimarca en La Aurora, a minutos de La Joya, Samborondón y Guayaquil. Estándares de concesionario, repuestos originales o genéricos, garantía escrita. 7 Premios Presidente Chevrolet.
 
-# Taller multimarca en La Aurora
+# Taller multimarca en La Aurora, a minutos de La Joya
 
 ## A minutos de Guayaquil y Samborondón
 
@@ -196,7 +196,7 @@ Cómo detectar señales de inundación en un carro usado: humedad, corrosión, f
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

@@ -77,13 +77,13 @@ El combo 1 incluye cambio de aceite Valvoline y filtro, con inspección de nivel
 
 ## Mantenimiento con garantía por escrito
 
-Taller en La Aurora, cerca de Guayaquil y Samborondón. Cotización sin compromiso y respuesta por WhatsApp para coordinar la cita.
+Taller en La Aurora, cerca de La Joya, Guayaquil y Samborondón. Cotización sin compromiso y respuesta por WhatsApp para coordinar la cita.
 
 [Agendar mi combo por WhatsApp](https://wa.me/593939057454?text=Quiero%20mi%20combo)
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

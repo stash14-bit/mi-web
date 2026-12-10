@@ -1,4 +1,4 @@
-> Recepción de vehículos con grúa las 24 horas, los 365 días del año, en Guayaquil, Samborondón y Daule. Si tu vehículo se repara con nosotros, cubrimos el 50% o el 100% del costo de la grúa. Escríbenos por WhatsApp.
+> Recepción de vehículos con grúa las 24 horas, los 365 días del año, en Guayaquil, La Joya, Samborondón y Daule. Si tu vehículo se repara con nosotros, cubrimos el 50% o el 100% del costo de la grúa. Escríbenos por WhatsApp.
 
 # Grúa 24 Horas en Guayaquil
 
@@ -24,7 +24,7 @@ Trabajamos con una grúa de confianza — tú solo nos escribes y coordinamos el
 
 ### 25km de Cobertura
 
-Guayaquil, Samborondón, Daule y La Aurora. Consúltanos si estás fuera de esta zona.
+Guayaquil, La Joya, Samborondón, Daule y La Aurora. Consúltanos si estás fuera de esta zona.
 
 ### 50% o 100% al Reparar Con Nosotros
 
@@ -70,7 +70,7 @@ Si tu vehículo se queda a reparar en Autonation, cubrimos el 50% o el 100% del 
 
 ### ¿En qué zonas dan servicio de grúa?
 
-Cubrimos aproximadamente 25km a la redonda de Guayaquil, Samborondón y Daule. Escríbenos por WhatsApp con tu ubicación y te confirmamos la cobertura para tu caso.
+Cubrimos aproximadamente 25km a la redonda de Guayaquil, La Joya, Samborondón y Daule. Escríbenos por WhatsApp con tu ubicación y te confirmamos la cobertura para tu caso.
 
 ### ¿Cómo coordino la grúa con Autonation?
 
@@ -84,7 +84,7 @@ Escríbenos por WhatsApp con tu ubicación y coordinamos la grúa. Tu vehículo 
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 
