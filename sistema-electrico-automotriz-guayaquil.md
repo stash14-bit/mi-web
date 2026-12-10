@@ -94,6 +94,8 @@ Sí. Reparamos alternadores y sistemas de carga, motores de arranque, arneses el
 
 ### Servicios relacionados
 
+También puedes ver nuestros [combos de mantenimiento](https://www.autonation.com.ec/combos) con precios.
+
 ## Diagnóstico computarizado gratuito con cada ingreso
 
 No gastes en repuestos sin saber qué falla. El diagnóstico correcto es la diferencia entre resolver el problema y desperdiciar dinero.

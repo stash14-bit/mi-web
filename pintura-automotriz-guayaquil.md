@@ -106,6 +106,8 @@ Referencia: un panel toma 1 a 2 días (preparación, aplicación, secado y pulid
 
 Sí. Todos los trabajos de pintura se entregan con garantía por escrito contra defectos de aplicación (desprendimiento, burbujas, diferencia de color). Atendemos clientes de Guayaquil, La Joya, Samborondón, La Aurora y Daule — el taller está detrás del Edificio Milenium.
 
+También puedes ver nuestros [combos de mantenimiento](https://www.autonation.com.ec/combos) con precios.
+
 ## El presupuesto es gratuito y sin compromiso
 
 Mándanos fotos por WhatsApp y te respondemos con un presupuesto en el día. Sin turnos previos para el presupuesto.

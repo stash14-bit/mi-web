@@ -102,6 +102,8 @@ Se soluciona con limpieza y desinfección del sistema más cambio de filtro. Es 
 
 ### Servicios relacionados
 
+También puedes ver nuestros [combos de mantenimiento](https://www.autonation.com.ec/combos) con precios.
+
 ## Diagnóstico gratuito con cada ingreso al taller
 
 No esperes a que se vacíe del todo. Ubicamos la fuga, te mostramos el presupuesto exacto y usamos siempre gas certificado.

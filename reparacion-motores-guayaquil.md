@@ -132,6 +132,8 @@ No lo enciendas y solicita remolque. El golpe de agua o hidrolock puede dañar b
 
 [Amortiguadores](/cambio-amortiguadores-guayaquil)
 
+También puedes ver nuestros [combos de mantenimiento](https://www.autonation.com.ec/combos) con precios.
+
 ## No esperes hasta que sea más caro
 
 Un problema de motor diagnosticado a tiempo cuesta una fracción de lo que cuesta ignorarlo. El diagnóstico es gratuito con cada ingreso.

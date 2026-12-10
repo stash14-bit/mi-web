@@ -116,6 +116,8 @@ Sí, y sin perder la garantía. Nuestro equipo trabajó más de 20 años en Auto
 
 No. En Ecuador la ley protege tu derecho a elegir dónde hacer el mantenimiento. Lo que protege la garantía es usar repuestos con la especificación correcta, respetar los intervalos y tener documentación — no el lugar. Te lo explicamos con el marco legal completo en nuestro artículo sobre garantía y talleres independientes.
 
+También puedes ver nuestros [combos de mantenimiento](https://www.autonation.com.ec/combos) con precios.
+
 ## Agenda tu cita. Hoy mismo.
 
 Primero el diagnóstico — siempre gratis. Después decides con información real en la mano.
