@@ -140,7 +140,7 @@ Un problema de motor diagnosticado a tiempo cuesta una fracción de lo que cuest
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), a minutos de La Joya y de Guayaquil.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

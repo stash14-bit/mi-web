@@ -119,7 +119,7 @@ También puedes ver nuestros [combos de mantenimiento](https://www.autonation.co
 [Consultar por WhatsApp](https://wa.me/593939057454?text=Hola%2C%20quiero%20cotizar%20el%20cambio%20de%20amortiguadores)
 
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), a minutos de La Joya y de Guayaquil.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

@@ -61,11 +61,11 @@ La clave es elegir un taller independiente que documente correctamente — porqu
 
 #### También puede interesarte
 
-No solo el aceite. Revisión completa, informe por escrito y el próximo service anotado. La Aurora, Guayaquil.
+No solo el aceite. Revisión completa, informe por escrito y el próximo service anotado. A minutos de La Joya y de Guayaquil.
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), a minutos de La Joya y de Guayaquil.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 

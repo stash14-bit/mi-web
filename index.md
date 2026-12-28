@@ -1,8 +1,6 @@
-> Taller multimarca en La Aurora, a minutos de La Joya, Samborondón y Guayaquil. Estándares de concesionario, repuestos originales o genéricos, garantía escrita. 7 Premios Presidente Chevrolet.
+> Taller multimarca a minutos de La Joya y de Guayaquil. Estándares de concesionario, repuestos originales o genéricos, garantía escrita. 7 Premios Presidente Chevrolet.
 
-# Taller multimarca en La Aurora, a minutos de La Joya
-
-## A minutos de Guayaquil y Samborondón
+# Taller multimarca a minutos de La Joya y de Guayaquil
 
 Estándares de concesionario, precios accesibles. Más de 20 años de experiencia y 7 Premios Presidente Chevrolet, con repuestos originales y genéricos.
 
@@ -102,7 +100,7 @@ Comunicación clara en cada etapa del proceso
 
 ## Tu taller multimarca ya te espera.
 
-Abrimos las puertas en La Aurora, detrás del Edificio Milenium. Agenda tu cita hoy — diagnóstico gratuito con cada ingreso y garantía escrita en todos los trabajos.
+Abrimos las puertas a minutos de La Joya y de Guayaquil, detrás del Edificio Milenium. Agenda tu cita hoy — diagnóstico gratuito con cada ingreso y garantía escrita en todos los trabajos.
 
 ## Eléctricos e Híbridos.
 
@@ -198,7 +196,7 @@ Cómo detectar señales de inundación en un carro usado: humedad, corrosión, f
 
 ---
 
-**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), cerca de La Joya, Guayaquil y Samborondón.
+**Autonation Taller Multimarca** — La Aurora, detrás del Edificio Milenium (Daule, Guayas, Ecuador), a minutos de La Joya y de Guayaquil.
 WhatsApp: +593 939 057 454 · Email: info@autonation.com.ec
 Horario: Lunes a Viernes 08:00–18:00, Sábado 08:00–14:00. Grúa 24/7.
 
